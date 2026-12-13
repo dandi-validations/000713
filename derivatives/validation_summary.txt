@@ -1,0 +1,14 @@
+--- Validation Summary ---
+Total issues: 19978
+By severity:
+  ERROR: 260
+  WARNING: 15425
+  INFO: 4293
+By validator:
+  nwbinspector: 15532
+  dandi: 4293
+  pynwb: 153
+By standard:
+  N/A: 15532
+  DANDI-LAYOUT: 4293
+  NWB: 153
